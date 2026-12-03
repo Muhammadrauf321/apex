@@ -1,0 +1,91 @@
+/* ==========================================================================
+   Design Tokens & Brand Variables — Apex Education Forum
+   Harmonized with the Apex Education Forum Brand Logo (Royal Blue + Crimson)
+   ========================================================================== */
+
+:root {
+  /* Brand Primary — Deep Royal Navy / Cobalt */
+  --color-primary: #0b2d6b;
+  --color-primary-light: #16469a;
+  --color-primary-dark: #07193a;
+  --color-primary-soft: #eef4ff;
+
+  /* Brand Accent — Signature Crimson Red */
+  --color-accent: #d90429;
+  --color-accent-hover: #b50322;
+  --color-accent-soft: #fff1f3;
+
+  /* Academic Gold Highlight */
+  --color-gold: #d97706;
+  --color-gold-soft: #fef3c7;
+
+  /* Semantic / Status */
+  --color-secondary: #0f766e;
+  --color-success: #15803d;
+  --color-success-soft: #dcfce7;
+  --color-warning: #b45309;
+  --color-warning-soft: #fef3c7;
+  --color-error: #dc2626;
+  --color-error-soft: #fee2e2;
+  --color-info: #1d4ed8;
+  --color-info-soft: #dbeafe;
+
+  /* Neutrals */
+  --color-bg: #ffffff;
+  --color-bg-alt: #f6f8fc;
+  --color-bg-elevated: #fcfdff;
+  --color-surface: #ffffff;
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* Typography Colors */
+  --color-text: #0f172a;
+  --color-text-secondary: #334155;
+  --color-text-muted: #64748b;
+  --color-text-light: #ffffff;
+
+  /* Gradients */
+  --gradient-hero: radial-gradient(circle at 82% 18%, rgba(217, 4, 41, 0.24) 0%, transparent 45%),
+    radial-gradient(circle at 15% 85%, rgba(22, 70, 154, 0.48) 0%, transparent 50%),
+    linear-gradient(135deg, #06132d 0%, #0b2d6b 56%, #0f3a87 100%);
+  --gradient-brand-bar: linear-gradient(90deg, #d90429 0%, #0b2d6b 55%, #16469a 100%);
+  --gradient-card-overlay: linear-gradient(180deg, rgba(7, 25, 58, 0.04) 0%, rgba(7, 25, 58, 0.72) 100%);
+
+  /* Typography */
+  --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Spacing Scale (8px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  /* Layout */
+  --container-max: 1220px;
+  --container-pad: 24px;
+  --header-height: 82px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(7, 25, 58, 0.05);
+  --shadow-sm: 0 2px 8px rgba(7, 25, 58, 0.06);
+  --shadow-md: 0 10px 30px rgba(7, 25, 58, 0.09);
+  --shadow-lg: 0 22px 50px rgba(7, 25, 58, 0.16);
+  --shadow-accent: 0 10px 24px rgba(217, 4, 41, 0.28);
+
+  /* Transitions */
+  --transition-fast: 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
